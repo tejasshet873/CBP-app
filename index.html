@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diet and Nutrition Awareness Tool for Anganwadi Children</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="loginView" class="login">
+  <form class="login-card" onsubmit="login(event)">
+    <div class="logo">🌱</div>
+    <h1>Diet and Nutrition Awareness Tool</h1>
+    <p>For Anganwadi children · Administrator sign in</p>
+    <label>Username<input id="u" autocomplete="username" required></label>
+    <label>Password<input id="p" type="password" autocomplete="current-password" required></label>
+    <p id="err" class="err" role="alert"></p>
+    <button class="btn" id="loginBtn">Sign in</button>
+    <p class="hint">Demo login: <b>admin</b> / <b>Admin@123</b><br>All data is fictional. Children's details are visible only after sign in.</p>
+  </form>
+</section>
+
+<div id="appView" hidden>
+  <header class="top">
+    <button class="menu" onclick="document.body.classList.toggle('navopen')" aria-label="Menu">☰</button>
+    <div class="brand">🌱 <span>Anganwadi Nutrition Tool</span></div>
+    <div class="who">Admin <button class="btn small ghost" onclick="logout()">Sign out</button></div>
+  </header>
+  <nav id="nav"></nav>
+  <main id="main"></main>
+</div>
+<dialog id="dlg"></dialog>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
